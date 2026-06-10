@@ -24,7 +24,7 @@ print("Imports OK")
 
 PEDIR_NOME = 1
 
-TOKEN = "TOKEN = os.environ["BOT_TOKEN"]"
+TOKEN = "TOKEN = os.environ[BOT_TOKEN]"
 BANCO = "bolao.db"
 
 
